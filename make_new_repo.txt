@@ -1,0 +1,24 @@
+Only do once:-
+
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+
+To get to directory where code is :-
+
+cd path\to\c-games
+git init -b main
+git add .
+git commit -m "Tic-tac-toe and Connect Four in C"
+
+Next, create the empty repo on GitHub. On github.com click + → New repository, name it c-games, and set it to Public, since free accounts need that for Pages. Leave "Add a README" unchecked. Then connect and push:
+
+
+git remote add origin https://github.com/YOUR-USERNAME/c-games.git
+git push -u origin main
+
+
+Next commit onwards always use this way:-
+
+git add .
+git commit -m "Intro text, turn prompts, cleaned debug output"
+git push
