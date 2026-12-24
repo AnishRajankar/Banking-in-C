@@ -1,3 +1,8 @@
+make terminal.html in docs first,then run :-
+C:\emsdk\emsdk_env.ps1
+emcc bank_app.c -o docs/index.html --shell-file terminal.html -O2 -sASYNCIFY -sFORCE_FILESYSTEM
+emrun docs\index.html
+
 Only do once:-
 
 git config --global user.name "Your Name"
