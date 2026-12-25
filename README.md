@@ -11,3 +11,6 @@ NEW THINGS LEARNT/SKILLS ACQUIRED -
 8. Rupee symbol(₹) is ctrl+alt+4.
 9. Lastly, learnt how to use Claude properly. I DID NOT use it to generate the logic of the code, but rather once I was done, I asked it to TEST it on all the millions of cases it could come up with, as it wasn't practical for me to do that. Though my OWN initial testing DID catch a few errors (like ₹0 balance kept it in infinite withdraw() loop, which I had to fix myself with an else if condition, see line 250.)
 10. Another use of Claude was that once I manually fixed all my bugs, I wanted to deploy this as a workable app to GitHub Pages. This one uses the emcc library but it ONLY worked on my localhost thing. So Claude helped with the terminal.html file, and initial lines(25 through 36) of bank_app.c.
+
+Do check out the working app at https://ani.is-a.dev/Banking-in-C/
+No need to download anything!
