@@ -33,7 +33,18 @@ As it compiles natively in the web, no need to download any file!
 
 ## PROOF OF WORK -
 
-* The screenshots are collated in.
+* The screenshots are collated [here.](https://github.com/AnishRajankar/Banking-in-C/tree/main/screenshots)
+
+    * Initialization,minimum balance,current balance & maximum transactions. ![Screenshot](https://raw.githubusercontent.com/AnishRajankar/Banking-in-C/refs/heads/main/screenshots/1.setting_balance_and_other_details.png "Terminal Screenshot")
+
+    * deposit() Function ![Screenshot](https://raw.githubusercontent.com/AnishRajankar/Banking-in-C/refs/heads/main/screenshots/2.deposit().png "Terminal Screenshot")
+
+    * withdraw() Function ![Screenshot](https://raw.githubusercontent.com/AnishRajankar/Banking-in-C/refs/heads/main/screenshots/3.withdraw().png "Terminal Screenshot")
+
+    * balance() Function ![Screenshot](https://raw.githubusercontent.com/AnishRajankar/Banking-in-C/refs/heads/main/screenshots/4.balance().png "Terminal Screenshot")
+
+    * quit() Function ![Screenshot](https://raw.githubusercontent.com/AnishRajankar/Banking-in-C/refs/heads/main/screenshots/5.quit()%20and%20summary.png "Terminal Screenshot")
+
 
 ## OTHER WORKS IN C LANGUAGE -
 
