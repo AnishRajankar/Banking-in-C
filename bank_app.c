@@ -175,7 +175,7 @@ int main(){
                 printf("INITIAL BALANCE --> ₹%d.\n",balance_set);
                 printf("FINAL BALANCE --> ₹%d.\n",balance);
 
-                printf("DETAILED SUMMARY -->\n");
+                printf("\nDETAILED SUMMARY -->\n");
                 for(int i = 0;i < trans_locale;i++){
                     int id = trans_id[i];
                     int type = trans_type[i];
