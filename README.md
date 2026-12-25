@@ -31,6 +31,21 @@ Do check out the working app at https://ani.is-a.dev/Banking-in-C/
 
 As it compiles natively in the web, no need to download any file!
 
+## WORKING -
+
+* Basically the app takes minimum balance needed for account FIRST, then asks user to set current balance (must be >= min_balance). Then, as C does NOT allow arrays without length to be declared, we ask user how many transactions they wish to do in THIS PARTICULAR SESSION, say 3. Then array with 3 values (as we use calloc() it defaults to 0) is made. I maintain array for transaction id, transaction type (deposit/withdraw), transaction amount and balance situation AFTER said transaction has taken place. Another var called trans_locale actually helps move the index +1 step after data is updated, so that it points where to store data when next transaction takes place. It also helps track how many transactions have taken place (as we CANNOT exceed max).
+
+* Then the MAIN loop is basic switch-case, with 4 options, and a default, to handle invalid input. A read_int function actually helped check user enters int and NOT float,char etc. It validates input properly even in the browser interface as I have tested.  Rupee symbol DOES NOT work in terminal, fortunately renders properly in browser.
+
+* deposit(), withdraw() work very similarly, but withdraw has additional step of checking whether withdraw amount is leaving enough in account and is NOT more than min balance. Also, negative vals were breaking both of these, so banned those too, plus zero also not allowed (so >0). After each deposit/withdrawal, srand(time(NULL)) generates the random ID as requested, of 5 digits and shows what happened in that transaction. All data gets stored in respective arrays automatically. 
+
+* Check balance is NOT a function, as my function is a GLOBAL value, I just display it.
+
+* Quit stops the operation (while condition of loop) and generates summary with for loop for all transactions. trans_locale comes in handy here as it can tell for loop when to stop, especially useful in case user stops BEFORE max_transactions run out. It then quits, and ends with thank you.
+
+* Each time loop runs, it compares trans_locale with max_trans, to ensure max transctions have NOT been surpassed. If so, loop breaks, and summary is generated (basically i forced user_input as 4 or 'quit' ).
+
+
 ## PROOF OF WORK -
 
 * The screenshots are collated [here.](https://github.com/AnishRajankar/Banking-in-C/tree/main/screenshots)
