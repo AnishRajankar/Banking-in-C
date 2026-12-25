@@ -70,7 +70,7 @@ int main(){
 
     int balance_set = 0;
     while (!balance_set){
-    printf("\nSET YOUR ACCOUNT BALANCE --> ₹");
+    printf("\nSET YOUR ACCOUNT BALANCE (>= ₹%d)--> ₹",min_balance);
     balance = read_int();
     if (balance > -1 && balance >= min_balance){
         printf("\nBALANCE SET!\n");
@@ -78,14 +78,14 @@ int main(){
         break;
     }
     else{
-        printf("\nI. BALANCE SHOULD BE AN INTEGER (NO DECIMAL ALLOWED) & POSITIVE IN VALUE.\n\nII. BALANCE MUST BE EQUAL TO OR EXCEED MINIMUM BALANCE.\n");
+        printf("\nI. BALANCE SHOULD BE AN INTEGER (NO DECIMAL ALLOWED) & POSITIVE IN VALUE.\n\nII. BALANCE MUST BE EQUAL TO OR EXCEED MINIMUM BALANCE. (₹%d)\n",min_balance);
     }
     }
 
     //max transactions to make arrays.
-
+    printf("\nI. ONE DEPOSIT COUNTS AS ONE TRANSACTION.\nII. ONE WITHDRAWAL COUNTS AS ONE TRANSACTION.\nIII. CHECKING BALANCE & VIEWING SESSION SUMMARY DO NOT COUNT AS TRANSACTIONS.\n");
     do {
-        printf("MAX TRANSACTIONS ALLOWED FOR THIS SESSION (RECOMMENDED IS 10) -->");
+        printf("\nMAX TRANSACTIONS ALLOWED FOR THIS SESSION (RECOMMENDED IS 5 , MINIMUM IS 1) -->");
         max_trans = read_int();
     }while (max_trans < 1);
 
@@ -174,8 +174,8 @@ int main(){
                 printf("TOTAL WITHDRAWAL AMOUNT --> -₹%d.\n",total_withdrawals);
                 printf("INITIAL BALANCE --> ₹%d.\n",balance_set);
                 printf("FINAL BALANCE --> ₹%d.\n",balance);
-
                 printf("\nDETAILED SUMMARY -->\n");
+                if (trans_locale != 0){
                 for(int i = 0;i < trans_locale;i++){
                     int id = trans_id[i];
                     int type = trans_type[i];
@@ -196,7 +196,10 @@ int main(){
                     printf("\nCURRENT BALANCE -> ₹%d\n",bala);
                     printf("\n= = = END OF TRANSACTION = = =\n");
                     }
-
+                }
+                else{
+                    printf("\nNOT APPLICABLE AS TRANSACTIONS ARE ZERO/ NO ACTIVITY.\n");
+                }
                 printf("\n= = = = = END OF SESSION = = = = =\n");
                 printf("\n THANK YOU FOR BANKING WITH US.");
                 break;
