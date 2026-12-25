@@ -1,6 +1,6 @@
-A BANKING APPLICATION IN C
+# A BANKING APPLICATION IN C
 
-NEW THINGS LEARNT/SKILLS ACQUIRED -
+## NEW THINGS LEARNT/SKILLS ACQUIRED -
 
 
 1. Randomization, and random integers in C, complete with seeding srand() with time(NULL). For the first time went BEYOND stdio library, and used stdlib.h and time.h for this.
@@ -19,14 +19,30 @@ NEW THINGS LEARNT/SKILLS ACQUIRED -
 
 8. Rupee symbol(₹) is ctrl+alt+4.
 
-9. Lastly, learnt how to use Claude properly. I DID NOT use it to generate the logic of the code, but rather once I was done, I asked it to TEST it on all the millions of cases it could come up with, as it wasn't practical for me to do that. Though my OWN initial testing DID catch a few errors (like ₹0 balance kept it in infinite withdraw() loop, which I had to fix myself with an else if condition, see around line 250.)
+9. Learnt how to use Claude properly. I DID NOT use it to generate the logic of the code, but rather once I was done, I asked it to TEST it on all the millions of cases it could come up with, as it wasn't practical for me to do that. Though my OWN initial testing DID catch a few errors (like ₹0 balance kept it in infinite withdraw() loop, which I had to fix myself with an else if condition, see around line 250.)
 
-10. Another use of Claude was that once I manually fixed all my bugs, I wanted to deploy this as a workable app to GitHub Pages. This one uses the emcc library but it ONLY worked on my localhost thing. So Claude helped with the terminal.html file, and initial lines(25 through 36) of bank_app.c.
+10. Another use of Claude was that once I manually fixed all my bugs, I wanted to deploy this as a workable app to GitHub Pages. This one uses the emcc library but it ONLY worked on my localhost thing. So Claude helped with the terminal.html file, and connected it to the c file, the code being found in the initial lines(25 through 36) of bank_app.c.
 
-Do check out the working app at https://ani.is-a.dev/Banking-in-C/ and it compiles natively in the web, so need to download anything!
+11. Learnt AND used  git commands and how to commit from PC itself, as upto this point I just use to hit * + * on the GitHub website and upload! I even made a small cheat sheet [here.](https://github.com/AnishRajankar/Banking-in-C/blob/main/make_new_repo.txt)
 
-Bored? Checkout -->
-TicTacToe (in C) --> https://ani.is-a.dev/tictactoe/
-Connect4 (in C) --> https://ani.is-a.dev/Connect4/
+12. Learnt about markdown formatting, using the hashtags and asterisks, allowing me to write this file FULLY by myself!
 
-I actually RE-USED the terminal.html from these projects for this! 
+Do check out the working app at https://ani.is-a.dev/Banking-in-C/ 
+
+As it compiles natively in the web, no need to download any file!
+
+## PROOF OF WORK -
+
+* The screenshots are collated in.
+
+## OTHER WORKS IN C LANGUAGE -
+
+Board Games won't bore you anymore! Checkout -->
+* TicTacToe (in C) --> https://ani.is-a.dev/tictactoe/
+  * [Github Repo](https://github.com/AnishRajankar/tictactoe)
++ Connect4 (in C) --> https://ani.is-a.dev/Connect4/
+  * [Github Repo](https://github.com/AnishRajankar/Connect4)
+
+I actually RE-USED the terminal.html from these projects for this!
+
+Thank You.
